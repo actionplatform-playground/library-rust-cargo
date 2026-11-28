@@ -1,0 +1,18 @@
+[project]
+name = "library-rust-cargo"
+type = "library"
+stack = "rust"
+template = "cargo"
+ci = "github"
+language = "rust"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/library-rust-cargo"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true

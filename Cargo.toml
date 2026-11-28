@@ -1,0 +1,8 @@
+[package]
+name = "library_rust_cargo"
+version = "0.0.0"
+edition = "2021"
+description = ""
+repository = "https://github.com/actionplatform-playground/library-rust-cargo"
+
+[dependencies]
